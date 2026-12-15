@@ -1,8 +1,8 @@
-# EUSTACHE GSM — page vitrine
+# EUSTACHE GSM — site vitrine
 
-Site vitrine statique pour EUSTACHE GSM à Vodjè, Cotonou. Présentation construite autour de la réparation mobile (activité demandée), de la vente de téléphones et des accessoires publiés par la boutique.
+Page statique responsive pour la boutique EUSTACHE GSM à Vodjè, Cotonou.
 
-Les photos de téléphones et le logo sont chargés depuis le site public eustache-gsm.com.
+La page met en avant les téléphones, les accessoires, le service après-vente, les informations pratiques et une prise de contact WhatsApp. Pour les réparations, la prestation, le prix et le délai sont à confirmer directement avec la boutique.
 
-Horaires, adresse et contacts repris du site officiel. Les prestations détaillées de réparation restent à confirmer auprès de la boutique.
+Les coordonnées, l’adresse, les horaires et les images du catalogue proviennent du site public [eustache-gsm.com](https://www.eustache-gsm.com/). La page comprend des métadonnées de partage, des données structurées, une galerie avec chargement différé, des liens téléphoniques et un accès rapide adapté au mobile.
 
